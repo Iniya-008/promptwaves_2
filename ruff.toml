@@ -1,0 +1,10 @@
+line-length = 120
+target-version = "py310"
+
+[lint]
+select = ["E", "F", "W", "B", "I", "UP", "SIM"]
+ignore = ["E501", "E731", "SIM108"]  # E501: long prompt/message strings; line length is enforced by `ruff format`
+
+[lint.per-file-ignores]
+"api/*.py" = ["E402"]
+"tests/*.py" = ["E501"]
